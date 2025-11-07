@@ -2,13 +2,11 @@ package h3;
 
 public class H3_main {
     public static void main(String[] args) {
-        // 1. Variablen deklarieren und initialisieren
-        int max = 5;        // maximale Anzahl von Fixplätzen
-        int fix = 2;        // aktuell vergebene Fixplätze
-        int wartend = 12;   // Personen auf der Warteliste
-        boolean istVoll = false; // wird später angepasst
+        int max = 5;
+        int fix = 2;
+        int wartend = 12;
+        boolean istVoll = false;
 
-        // 2. Logik zur Verwaltung der Warteliste
         if (fix < max && wartend > 0) {
             int freiePlaetze = max - fix;
 
@@ -29,7 +27,6 @@ public class H3_main {
             }
         }
 
-        // 3. Ausgabe
         System.out.println("Maximale Plätze: " + max);
         System.out.println("Fix vergebene Plätze: " + fix);
         System.out.println("Wartende Personen: " + wartend);

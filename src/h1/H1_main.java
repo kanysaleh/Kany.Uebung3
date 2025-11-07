@@ -3,8 +3,8 @@ package h1;
 public class H1_main {
     public static void main(String[] args) {
         // 1. Variablen deklarieren und mit beliebigen Werten initialisieren
-        double guthaben = -100;      // aktuelles Guthaben
-        double monEingang = 200;     // monatlicher Geldeingang
+        double guthaben = -200;      // aktuelles Guthaben
+        double monEingang = 300;     // monatlicher Geldeingang
         int rating = -2;             // aktuelle Bewertung
         boolean warnhinweis;
         boolean negativ;

@@ -3,7 +3,7 @@ package h2;
 public class H2_main {
     public static void main(String[] args) {
         // 1. Variablen deklarieren und initialisieren
-        int jahr = 2024;        // beliebiges Jahr
+        int jahr = 1700;        // beliebiges Jahr
         boolean schalt;         // wird später berechnet
 
         // 2. Überprüfen, ob Schaltjahr
